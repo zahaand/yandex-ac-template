@@ -1,0 +1,35 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse / VS Code (на случай, если кто-то форкнет и откроет в другой IDE)
+.classpath
+.project
+.settings/
+.vscode/
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.swp
+*~
+
+# Локальные конфиги среды (если вдруг появятся)
+.env
+.env.local
